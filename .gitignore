@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Datasets and model weights
+data/
+**/data/
+*.tar.gz
+*.pth
+*.pt
+*.pkl
+
+# Internal planning files
+REORGANIZE_STATUS.md
